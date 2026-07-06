@@ -1,1 +1,1 @@
-Vrijeme prezentacija: 7 minuta
+Vrijeme prezentacije: 7 minuta
