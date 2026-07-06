@@ -1,0 +1,3990 @@
+#LyX file created by tex2lyx 2.5
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin C:/Users/Erdal/Desktop/ETF/3. godina/6. semestar/SRREES/dokumentacija/
+\textclass article
+\begin_preamble
+% ---------------------------------------------------------------------------
+%  TEHNI\v{C}KA DOKUMENTACIJA za kolegij SRREES
+%  Projekat: natID plugin PFConverterCmplx
+%            (MATPOWER .m  ->  dTwin power-flow .dmodl/.vmodl, kompleksne koord.)
+%
+%  LaTeX izvor. Uvoz u LyX:
+%     File -> Import -> LaTeX (plain)   (koristi tex2lyx)
+%  ili:  pdflatex dokumentacijaSRREES.txt
+% ---------------------------------------------------------------------------
+
+
+\PassOptionsToPackage{bosnian}{babel}
+\usepackage{babel}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{ragged2e}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+
+% --- LyX-safe tabela: bez vlastitih L/Y tipova kolona ---
+% VA\v{Z}NO: fajl je sa\v{c}uvan kao UTF-8. U LyX-u importovati preko File -> Import -> LaTeX (plain).
+% Ako se ure\dj{}uje u Notepadu/VS Code, obavezno Save with Encoding -> UTF-8.
+% --- Bolje lomljenje dugih redova i tabela ---
+\setlength{\emergencystretch}{3em}
+
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  breaklines=true,
+  breakatwhitespace=false,
+  columns=fullflexible,
+  keepspaces=true,
+  frame=single,
+  framesep=4pt,
+  rulecolor=\color{gray!50},
+  showstringspaces=false,
+  tabsize=2,
+}
+\lstdefinestyle{cpp}{language=C++,
+  keywordstyle=\color{blue!70!black},
+  commentstyle=\color{green!45!black}\itshape,
+  stringstyle=\color{red!60!black}}
+
+
+\end_preamble
+\use_default_options false
+\begin_modules
+graphicboxes
+\end_modules
+\maintain_unincluded_children no
+\language bosnian
+\language_package default
+\inputencoding utf8
+\fontencoding T1
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_bookmarks 0
+\pdf_bookmarksnumbered 0
+\pdf_bookmarksopen 0
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks 0
+\pdf_pdfborder 0
+\pdf_colorlinks 0
+\pdf_backref false
+\pdf_pdfusetitle 0
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\crossref_package prettyref
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style polish
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% =========================== NASLOVNA STRANA ===============================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{titlepage}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset VSpace 1.2cm*
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% --- ETF logo ---
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Graphics 
+	filename lgo.png
+	special height=2.6cm
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 0.7cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+Large
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+scshape
+\end_layout
+
+\end_inset
+
+ Elektrotehnički fakultet
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 3.0cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+LARGE
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bfseries
+\end_layout
+
+\end_inset
+
+ Konvertor tokova snaga
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\backslash
+[6pt]
+\end_layout
+
+\end_inset
+
+ u kompleksnim koordinatama
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset VSpace 0.5cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+itshape
+\end_layout
+
+\end_inset
+
+ Tehnička dokumentacija — natID plugin 
+\emph on
+PFConverterCmplx
+\emph default
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 2.6cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bfseries
+\end_layout
+
+\end_inset
+
+ Erdal Šaljić (19707)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 1.4cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Predmet:
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Strukture i režimi rada elektroenergetskih sistema
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 0.8cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Profesor:
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Izudin Džafić
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace vfill
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Sarajevo, juli 2026.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{titlepage}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\begin_inset VSpace bigskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Pregled
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\emph on
+PFConverterCmplx
+\emph default
+ je natID dinamički plugin koji ulazni 
+\series bold
+MATPOWER
+\series default
+ 
+\family typewriter
+.m
+\family default
+ opis elektroenergetske mreže pretvara u 
+\series bold
+dTwin
+\series default
+ model tokova snaga u 
+\series bold
+kompleksnim koordinatama
+\series default
+ (
+\family typewriter
+.dmodl
+\family default
+) te prateći vizuelni model (
+\family typewriter
+.vmodl
+\family default
+). Plugin 
+\emph on
+samo generiše
+\emph default
+ tekst modela; numeričko rješenje računa dTwin. Ova dokumentacija opisuje okruženje, gradnju, arhitekturu, formate ulaza/izlaza, javni API modula, korištenje i raspored (deployment).
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset VSpace fullline
+\end_inset
+
+ 
+\begin_inset VSpace fullline
+\end_inset
+
+ 
+\begin_inset VSpace fullline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Okruzenje i gradnja
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset VSpace fullline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+Preduvjeti
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+CMake i C++ prevodilac: 
+\series bold
+MSVC
+\series default
+ (Visual Studio 2022, x64) na Windowsu; 
+\series bold
+Clang
+\series default
+ na macOS/Linux. 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+natID SDK (Common: 
+\family typewriter
+td
+\family default
+, 
+\family typewriter
+fo
+\family default
+, 
+\family typewriter
+mu
+\family default
+, 
+\family typewriter
+sparse
+\family default
+, 
+\family typewriter
+dense
+\family default
+, 
+\family typewriter
+sc
+\family default
+, 
+\family typewriter
+gui
+\family default
+) i 
+\family typewriter
+DevEnv/Common.cmake
+\family default
+. 
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+Gradnja (Windows / VS2022)
+\end_layout
+
+\begin_layout Enumerate
+
+\lang bosnian
+Konfiguracija: CMake generator ,,Visual Studio 17 2022
+\begin_inset Quotes prd
+\end_inset
+
+, platforma x64. 
+\end_layout
+
+\begin_layout Enumerate
+
+\lang bosnian
+Gradnja 
+\family typewriter
+TestPFConverterCmplx
+\family default
+ (povlači i plugin kao zavisnost). 
+\end_layout
+
+\begin_layout Enumerate
+
+\lang bosnian
+Izlazni artefakti: 
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+natID.RAMDisk/Out/TestPFConverterCmplxSol/Debug/
+\end_layout
+
+\begin_layout Plain Layout
+    pfConverterCmplxD.dll     (plugin, Debug)
+\end_layout
+
+\begin_layout Plain Layout
+    testPFConverterCmplx.exe  (testni host)
+\end_layout
+
+\begin_layout Plain Layout
+Release ekvivalent:
+\end_layout
+
+\begin_layout Plain Layout
+    pfConverterCmplx.dll      (plugin, Release - za dTwin app)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+Cross-platform pravila
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Samo prenosivi natID tipovi/API: 
+\family typewriter
+td::String
+\family default
+, 
+\family typewriter
+fo::
+\family default
+ I/O, 
+\family typewriter
+sparse::
+\family default
+/
+\family typewriter
+dense::
+\family default
+, 
+\family typewriter
+std::complex
+\family default
+, standardni C++. Bez 
+\family typewriter
+<windows.h>
+\family default
+, Win32 poziva, MSVC ekstenzije ili POSIX-only poziva. 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Izvozni makro je natID 
+\family typewriter
+PLUGIN_API
+\family default
+. 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Ime plugina se postavlja 
+\emph on
+bez
+\emph default
+ ekstenzije; CMake proizvodi 
+\family typewriter
+.dll
+\family default
+/
+\family typewriter
+.dylib
+\family default
+/
+\family typewriter
+.so
+\family default
+. 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Bez apsolutnih/Windows putanja u kodu (koristiti kose crte / 
+\family typewriter
+fo::fs::path
+\family default
+ / relativne putanje). 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Tačna veličina slova u svakom 
+\family typewriter
+#include
+\family default
+ (macOS/Linux su osjetljivi na veličinu). 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Zadržati 
+\family typewriter
+TestPFConverterCmplx/src/Info.plist
+\family default
+ (macOS app bundle). 
+\end_layout
+
+\begin_layout Itemize
+
+\lang bosnian
+Decimalni separator: 
+\family typewriter
+mu::ScopedCLocale
+\family default
+ na početku generisanja (tačka ,,
+\family typewriter
+.
+\family default
+
+\begin_inset Quotes prd
+\end_inset
+
+ kao separator na svim locale-ima). 
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Arhitektura i moduli
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Računska logika je odvojena od GUI-ja u tri prenosiva modula. GUI-nezavisne funkcije primaju 
+\family typewriter
+td::String& errMsg
+\family default
+ (ne GUI widget), pa se lako testiraju i pozivaju iz radne niti.
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\lang bosnian
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="9" columns="3">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="0pt">
+<column alignment="none" valignment="top" special="@{}l">
+<column alignment="left" valignment="top">
+<column alignment="none" valignment="top" special="l@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+Modul 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+Prostor imena 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+Uloga 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+MatpowerCase.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+mp
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+parser 
+\family typewriter
+.m
+\family default
+ + evaluator izraza 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+YBus.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+yb
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+rijetka kompleksna 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ + faktorizacija 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+DmodlWriter.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+dm
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+.dmodl
+\family default
+ i 
+\family typewriter
+.vmodl
+\family default
+ pisac 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+PFConverterCmplx.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+sc::IPlugin
+\family default
+, 
+\family typewriter
+createModel()
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+ViewConv.h
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+Converter tab + višenitna konverzija 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+ViewOptions.h
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+Options tab 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+DialogHelp.h
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+Help prozor 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+TabView.h
+\family default
+, 
+\family typewriter
+WindowPlugin.h
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\lang bosnian
+okvir prozora 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Paragraph
+
+\lang bosnian
+Tok podataka (
+\family typewriter
+createModel
+\family default
+).
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset Float figure
+placement h
+wide false
+sideways false
+status open
+
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Flex Resizebox
+status collapsed
+
+\begin_layout Plain Layout
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textwidth
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+
+\begin_layout Standard
+!
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[
+\end_layout
+
+\begin_layout Plain Layout
+  node distance=9mm,
+\end_layout
+
+\begin_layout Plain Layout
+  box/.style=draw, rounded corners, align=center, minimum height=12mm,
+\end_layout
+
+\begin_layout Plain Layout
+              minimum width=24mm, font=
+\backslash
+small, fill=blue!6,
+\end_layout
+
+\begin_layout Plain Layout
+  io/.style=draw, align=center, minimum height=12mm, minimum width=20mm,
+\end_layout
+
+\begin_layout Plain Layout
+             font=
+\backslash
+small, fill=gray!12,
+\end_layout
+
+\begin_layout Plain Layout
+  arr/.style=->, thick]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[io]  (m)     {
+\backslash
+texttt{.m}
+\backslash
+
+\backslash
+ MATPOWER};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[box, right=of m]     (parse) {
+\backslash
+texttt{mp::parseCase}
+\backslash
+
+\backslash
+ parser};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[box, right=of parse] (ybus)  {
+\backslash
+texttt{yb::buildYBus}
+\backslash
+
+\backslash
+ $Y_{bus}$ + factorize};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[box, right=of ybus]  (write) {
+\backslash
+texttt{dm::writeDmodl}
+\backslash
+
+\backslash
+ 
+\backslash
+texttt{writeVmodl}};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[io,  right=of write]  (out)   {
+\backslash
+texttt{.dmodl}
+\backslash
+
+\backslash
+ 
+\backslash
+texttt{.vmodl}};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (m)     -- (parse);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (parse) -- (ybus);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (ybus)  -- (write);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (write) -- (out);
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Tok podataka kroz plugin (
+\family typewriter
+createModel
+\family default
+).
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:flowdoc"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+parseCase(.m) -> buildYBus (addTriple + factorize)
+\end_layout
+
+\begin_layout Plain Layout
+             -> writeDmodl -> DigitalModel arhiva -> fo::createTextFile(.dmodl)
+\end_layout
+
+\begin_layout Plain Layout
+             -> writeVmodl -> VisualModel  arhiva -> fo::createTextFile(.vmodl)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Format ulaza: MATPOWER 
+\family typewriter
+.m
+\family default
+
+\end_layout
+
+\begin_layout Standard
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Parsira se 
+\family typewriter
+mpc.baseMVA
+\family default
+ i tri matrična bloka. Korištene kolone (0-bazirano):
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\lang bosnian
+
+\size small
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+setlength{
+\backslash
+tabcolsep}{4pt}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset FormulaMacro
+\renewcommand{\arraystretch}{1.15}
+\end_inset
+
+ 
+\begin_inset Tabular 
+<lyxtabular version="3" rows="4" columns="3">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="0pt">
+<column alignment="none" valignment="top" special="@{}p{0.18\textwidth}">
+<column alignment="none" valignment="top" width="50text%">
+<column alignment="none" valignment="top" special="p{0.25\textwidth}@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Blok 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Kolone (indeks: značenje) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Napomena 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+mpc.bus
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+0 id, 1 type, 2 Pd, 3 Qd, 4 Gs, 5 Bs, 7 Vm, 8 Va 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+type 1/2/3 = PQ/PV/slack 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+mpc.gen
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+0 bus, 1 Pg, 2 Qg, 3 Qmax, 4 Qmin, 5 Vg, 6 mBase, 7 status, 8 Pmax, 9 Pmin 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+status<0.1
+\family default
+ = van pogona 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+mpc.branch
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+0 f, 1 t, 2 r, 3 x, 4 b, 8 ratio, 9 angle, 10 status 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+ratio 0 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ 1.0; angle odgođen 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Paragraph
+
+\lang bosnian
+Ponašanje parsera.
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+Blokovi 
+\family typewriter
+[ \SpecialChar ldots
+];
+\family default
+ čitaju se uz uklanjanje 
+\family typewriter
+%
+\family default
+ komentara. 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+Preskaču se generatori i grane van pogona (
+\family typewriter
+status<0.1
+\family default
+). 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+PV čvor bez ijednog generatora u pogonu degradira se u PQ. 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+Podudaranje sekcije zahtijeva ne-identifikatorski znak iza ključa, pa 
+\family typewriter
+mpc.bus
+\family default
+ 
+\begin_inset Formula $\neq$
+\end_inset
+
+ 
+\family typewriter
+mpc.bus_name
+\family default
+, 
+\family typewriter
+mpc.gen
+\family default
+ 
+\begin_inset Formula $\neq$
+\end_inset
+
+ 
+\family typewriter
+mpc.gencost
+\family default
+. 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+Skalarni izrazi (
+\family typewriter
+50/3
+\family default
+, 
+\family typewriter
+12/sqrt(3)
+\family default
+, 
+\family typewriter
+2˖̂3
+\family default
+, 
+\family typewriter
+Inf
+\family default
+, \SpecialChar ldots
+) računa ugrađeni evaluator (
+\family typewriter
+mp::evaluateExpr
+\family default
+), bez 
+\family typewriter
+eval
+\family default
+. Prazno/prazan red 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ 0. 
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Validirano: 
+\family typewriter
+case9
+\family default
+ (9/3/9), 
+\family typewriter
+case14
+\family default
+ (14/5/20), 
+\family typewriter
+case30
+\family default
+ (30/6/41), 
+\family typewriter
+case57
+\family default
+ (57/7/80), 
+\family typewriter
+case118
+\family default
+ (118/54/186), 
+\family typewriter
+case300
+\family default
+ (300/69/411) — broj čvorova/generatora/grana.
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Format izlaza: 
+\family typewriter
+.dmodl
+\family default
+ (kompleksni power-flow)
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Sekcije se ispisuju ovim redom: 
+\family typewriter
+Header
+\family default
+, 
+\family typewriter
+Model
+\family default
+, 
+\family typewriter
+Vars
+\family default
+, 
+\family typewriter
+Params
+\family default
+, 
+\family typewriter
+NLEs
+\family default
+, (opciono) 
+\family typewriter
+PostProc
+\family default
+, 
+\family typewriter
+end
+\family default
+.
+\end_layout
+
+\begin_layout Paragraph
+
+\lang bosnian
+Zaglavlje i model.
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+Model [type=NL domain=cmplx eps=1e-6 name="Power Flow for case9"]:
+\end_layout
+
+\end_inset
+
+
+\family typewriter
+domain=cmplx
+\family default
+ znači kompleksnu domenu; 
+\family typewriter
+eps
+\family default
+ je tolerancija solvera (ispisana kao string, npr. 
+\family typewriter
+1e-6
+\family default
+); 
+\family typewriter
+type=NL
+\family default
+ = nelinearni sistem.
+\end_layout
+
+\begin_layout Paragraph
+
+\lang bosnian
+Varijable i parametri.
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+Vars [conj=true out=true]
+\family default
+: ne-slack naponi 
+\family typewriter
+V_k
+\family default
+, flat-start na slack napon (
+\family typewriter
+V_k = V_s
+\family default
+); 
+\family typewriter
+conj=true
+\family default
+ znači da solveru je dostupan i konjugat. 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+Slack napon je parametar: 
+\family typewriter
+V_s = Vm * e˖̂(1i*Va_rad)
+\family default
+ (Vm iz gen 
+\family typewriter
+Vg
+\family default
+ ako postoji, inace bus 
+\family typewriter
+Vm
+\family default
+). 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+Y
+\family default
+ parametri po redu, sve kolone rastuce po id-u čvora, dijagonala umetnuta na svoje prirodno mjesto. 
+\series bold
+Konvencija predznaka:
+\series default
+ dijagonalni 
+\family typewriter
+Y_i_i
+\family default
+ = stvarni 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ dijagonalni član; vandijagonalni 
+\family typewriter
+Y_i_j
+\family default
+ = 
+\emph on
+negiran
+\emph default
+ 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ vandijagonalni clan (strana serijske admitanse), a jednačina ih 
+\emph on
+oduzima
+\emph default
+. 
+\end_layout
+
+\begin_layout Itemize
+
+\size small
+
+\lang bosnian
+Injekcije rastuce po id-u: PV čvor 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ 
+\family typewriter
+P
+\shape italic
+k
+\shape default
+_inj
+\family default
+, 
+\family typewriter
+V_
+\shape italic
+k
+\shape default
+_sp
+\family default
+ (+ Q-limit blok); PQ čvor 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ kompleksna 
+\family typewriter
+S
+\shape italic
+k
+\shape default
+_inj
+\family default
+. 
+\end_layout
+
+\begin_layout Paragraph
+
+\lang bosnian
+Jednacine (
+\family typewriter
+NLEs
+\family default
+).
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Neka je 
+\begin_inset Formula $\Sigma_k$
+\end_inset
+
+ suma 
+\family typewriter
+Y_k_k*V_k - Y_k_a*V_a - \SpecialChar ldots
+
+\family default
+ 
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+// PQ cvor k:
+\end_layout
+
+\begin_layout Plain Layout
+V_k * conj(Sigma_k) - Sk_inj = 0
+\end_layout
+
+\begin_layout Plain Layout
+conj(V_k) * (Sigma_k) - conj(Sk_inj) = 0
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+// PV cvor k (Q-limiti ukljuceni):
+\end_layout
+
+\begin_layout Plain Layout
+V_k * conj(Sigma_k) + conj(V_k) * (Sigma_k) - 2 * Pk_inj = 0
+\end_layout
+
+\begin_layout Plain Layout
+if cGenkReg:
+\end_layout
+
+\begin_layout Plain Layout
+    V_k * conj(V_k) - V_k_sp^2 = 0
+\end_layout
+
+\begin_layout Plain Layout
+else:
+\end_layout
+
+\begin_layout Plain Layout
+    V_k * conj(Sigma_k) - conj(V_k) * (Sigma_k) - 2i * Qk_inj = 0
+\end_layout
+
+\begin_layout Plain Layout
+end
+\end_layout
+
+\end_inset
+
+
+\family typewriter
+PostProc
+\family default
+ (kada su Q-limiti uključeni) preračunava reaktivnu injekciju PV čvora iz riješenih napona: 
+\family typewriter
+Qk_inj = imag(V_k * conj(Sigma_k))
+\family default
+.
+\end_layout
+
+\begin_layout Paragraph
+
+\lang bosnian
+Format brojeva.
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+%.17g
+\family default
+ (pun round-trip); kompleksni broj kao 
+\family typewriter
+<re> + <im>i
+\family default
+. 
+\family typewriter
+eps
+\family default
+ se piše doslovno kao string.
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Format izlaza: 
+\family typewriter
+.vmodl
+\family default
+ (vizuelni model)
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Minimalni vizuelni model: jedan 
+\family typewriter
+linePlot
+\family default
+ koji crta 
+\family typewriter
+abs(V_k)
+\family default
+ svakog čvora po iteraciji (
+\begin_inset Formula $y$
+\end_inset
+
+-osa 
+\begin_inset Formula $|V|$
+\end_inset
+
+ u p.u., 
+\begin_inset Formula $x$
+\end_inset
+
+-osa broj iteracije). Služi za vizuelno praćenje konvergencije u dTwinu. 
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+linePlot [minY=0.8 maxY=1.1 xLabel="iter#" yLabel="|V| [p.u.]" ...]:
+\end_layout
+
+\begin_layout Plain Layout
+    @x << totIter#
+\end_layout
+
+\begin_layout Plain Layout
+    @y << abs(V_1) [width=2 name="V_1"]
+\end_layout
+
+\begin_layout Plain Layout
+    ...
+\end_layout
+
+\begin_layout Plain Layout
+    @cond -> repeat# == 0
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+API referenca (javne funkcije i strukture)
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+
+\family typewriter
+mp
+\family default
+ — MatpowerCase
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset listings
+lstparams "style=cpp"
+inline false
+status open
+
+\begin_layout Plain Layout
+enum BusType { PQ = 1, PV = 2, SLACK = 3 };
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+struct Bus    { int id,type; double Pd,Qd,Gs,Bs,Vm,Va; };
+\end_layout
+
+\begin_layout Plain Layout
+struct Gen    { int busId; double Pg,Qg,Qmax,Qmin,Vg,mBase,Pmax,Pmin; };
+\end_layout
+
+\begin_layout Plain Layout
+struct Branch { int fbus,tbus; double r,x,b,ratio,angle; };
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+struct Case {
+\end_layout
+
+\begin_layout Plain Layout
+    double baseMVA;
+\end_layout
+
+\begin_layout Plain Layout
+    std::vector<Bus> buses;                 // svi cvorovi
+\end_layout
+
+\begin_layout Plain Layout
+    std::vector<Gen> gens;                   // samo generatori u pogonu
+\end_layout
+
+\begin_layout Plain Layout
+    std::vector<Branch> branches;            // samo grane u pogonu
+\end_layout
+
+\begin_layout Plain Layout
+    std::map<int,int> busIndex;              // id cvora -> indeks u buses
+\end_layout
+
+\begin_layout Plain Layout
+    std::map<int,std::vector<int>> gensByBus;// id cvora -> indeksi u gens
+\end_layout
+
+\begin_layout Plain Layout
+    int slackCount;
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+double evaluateExpr(const td::String& expr);                       // skalarni izraz -> double
+\end_layout
+
+\begin_layout Plain Layout
+bool   parseCase(const td::String& fileName, Case& mpc,            // parsira .m
+\end_layout
+
+\begin_layout Plain Layout
+                 td::String& errMsg);
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+
+\family typewriter
+yb
+\family default
+ — YBus
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset listings
+lstparams "style=cpp"
+inline false
+status open
+
+\begin_layout Plain Layout
+struct YBus {
+\end_layout
+
+\begin_layout Plain Layout
+    int n;
+\end_layout
+
+\begin_layout Plain Layout
+    std::vector<std::complex<double>> Yii;   // stvarna dijagonala (po indeksu cvora)
+\end_layout
+
+\begin_layout Plain Layout
+    std::map<int, std::map<int, std::complex<double>>> Yij; // [fromId][toId] = stvarni vandijag.
+\end_layout
+
+\begin_layout Plain Layout
+    bool factorized;
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+// Sklopi rijetku kompleksnu Ybus (addTriple), faktoriziraj (LU) radi provjere
+\end_layout
+
+\begin_layout Plain Layout
+// regularnosti, i popuni akumulator (Yii/Yij) za kasniji ispis .dmodl.
+\end_layout
+
+\begin_layout Plain Layout
+bool buildYBus(const mp::Case& mpc, YBus& ybus, td::String& errMsg);
+\end_layout
+
+\end_inset
+
+Napomena: 
+\family typewriter
+Yij
+\family default
+ čuva 
+\emph on
+stvarni
+\emph default
+ 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ vandijagonalni član (
+\begin_inset Formula $-y/\overline{a}$
+\end_inset
+
+); pisac 
+\family typewriter
+.dmodl
+\family default
+ ga negira pri ispisu (Odluka A).
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+
+\family typewriter
+dm
+\family default
+ — DmodlWriter
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset listings
+lstparams "style=cpp"
+inline false
+status open
+
+\begin_layout Plain Layout
+bool writeDmodl(const mp::Case& mpc, const yb::YBus& ybus,
+\end_layout
+
+\begin_layout Plain Layout
+                const td::String& modelName, const td::String& eps,
+\end_layout
+
+\begin_layout Plain Layout
+                const td::String& reportType,   // "Solved"|"All"|"AllDetails"
+\end_layout
+
+\begin_layout Plain Layout
+                bool includeQLimits,             // ukljuci cGenReg/Q-limit/PostProc
+\end_layout
+
+\begin_layout Plain Layout
+                const std::function<void(double)>& onProgress, // 0..1 napredak
+\end_layout
+
+\begin_layout Plain Layout
+                td::MutableString& out, td::String& errMsg);
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+bool writeVmodl(const mp::Case& mpc, const td::String& modelName,
+\end_layout
+
+\begin_layout Plain Layout
+                td::MutableString& out, td::String& errMsg);
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+Plugin ulazna tačka
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+PFConverterCmplx
+\family default
+ implementira 
+\family typewriter
+sc::IPlugin
+\family default
+; izvozi se 
+\family typewriter
+extern 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+C
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+ getPluginInterface()
+\family default
+. 
+\family typewriter
+createModel(\SpecialChar ldots
+)
+\family default
+ je GUI-nezavisna/thread-safe: 
+\begin_inset listings
+lstparams "style=cpp"
+inline false
+status open
+
+\begin_layout Plain Layout
+// pojednostavljen potpis (uz status i callbacke za nit)
+\end_layout
+
+\begin_layout Plain Layout
+createModel(..., td::String& statusMsg,
+\end_layout
+
+\begin_layout Plain Layout
+            const std::function<void(double)>& onProgress,
+\end_layout
+
+\begin_layout Plain Layout
+            const std::function<void(const td::String&)>& onLog);
+\end_layout
+
+\begin_layout Plain Layout
+// getModelType() -> ModelType::NL
+\end_layout
+
+\begin_layout Plain Layout
+// getMenuName()  -> "MATPOWER -> PF (complex) Converter"
+\end_layout
+
+\end_inset
+
+Izlaz se dobija preko 
+\family typewriter
+pIPlugin->getArchive(ArchType::DigitalModel)
+\family default
+ i 
+\family typewriter
+::VisualModel
+\family default
+; tekst se upisuje 
+\family typewriter
+memOut.put(str,len)
+\family default
+, pa 
+\family typewriter
+fo::createTextFile(\SpecialChar ldots
+)
+\family default
+ + 
+\family typewriter
+writeToFile
+\family default
+. 
+\family typewriter
+.vmodl
+\family default
+ putanja preko 
+\family typewriter
+fo::replaceFileExtension<false>(out, 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+.vmodl
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+)
+\family default
+.
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Koristenje
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+dTwin aplikacija
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Otvoriti dTwin aplikaciju i na navigacijskoj traci izabrati model, zatim import, i na kraju 
+\family typewriter
+PFConverter Complex
+\family default
+. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Odabrati ulazni fajl iz kojeg želimo generisati jednačine. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Odabrati lokaciju na kojoj želimo sačuvati 
+\family typewriter
+.dmodl
+\family default
+ i 
+\family typewriter
+.vmodl
+\family default
+ fajlove. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Kliknuti 
+\series bold
+Convert
+\series default
+. Traka napretka i dnevnik prate tok u realnom vremenu. 
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+Opcije (Options tab)
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+setlength{
+\backslash
+tabcolsep}{4pt}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset FormulaMacro
+\renewcommand{\arraystretch}{1.15}
+\end_inset
+
+ 
+\begin_inset Tabular 
+<lyxtabular version="3" rows="6" columns="3">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="0pt">
+<column alignment="none" valignment="top" special="@{}p{0.27\textwidth}">
+<column alignment="none" valignment="top" width="25text%">
+<column alignment="none" valignment="top" special="p{0.40\textwidth}@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Kontrola 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Polje u 
+\family typewriter
+Options
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Efekat 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Naziv modela 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+modelName
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+Model[name=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+\SpecialChar ldots
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+]
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Tolerancija 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+eps
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+Model[eps=\SpecialChar ldots
+]
+\family default
+; default 
+\family typewriter
+1e-6
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Tip izvještaja 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+reportType
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+report=
+\family default
+ u zaglavlju 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Ukljuci Q-limite 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+includeQLimits
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+cGenReg/Q-limit/PostProc blokovi 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Generisi 
+\family typewriter
+.vmodl
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\family typewriter
+writeVmodl
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+preskače 
+\family typewriter
+.vmodl
+\family default
+ kad je isključeno 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+
+\lang bosnian
+Validacija u dTwinu
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Otvoriti generisani 
+\family typewriter
+.dmodl
+\family default
+ u dTwin aplikaciji, kliknuti 
+\series bold
+Solve
+\series default
+, uporediti napone s MATPOWER 
+\family typewriter
+runpf()
+\family default
+ (očekivano: 
+\begin_inset Formula $V_1=1.040$
+\end_inset
+
+, 
+\begin_inset Formula $V_2=1.025$
+\end_inset
+
+, 
+\begin_inset Formula $V_3=1.025$
+\end_inset
+
+; potrošački čvorovi 
+\begin_inset Formula $\approx 0.99$
+\end_inset
+
+–
+\begin_inset Formula $1.00$
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Section
+
+\lang bosnian
+Raspored (deployment) u dTwin aplikaciju
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Sagraditi 
+\series bold
+Release
+\series default
+ 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ 
+\family typewriter
+pfConverterCmplx.dll
+\family default
+ (Debug DLL se obično ne učitava u Release aplikaciju zbog miješanja debug/release CRT-a). 
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Kopirati 
+\family typewriter
+pfConverterCmplx.dll
+\family default
+ u plugins folder: 
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+Windows:  C:/Users/<user>/ba.natID/dTwin/plugins
+\end_layout
+
+\begin_layout Plain Layout
+macOS:    ~/ba.natID/dTwin/plugins
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+
+\begin_inset Argument listpreamble:1
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+setcounter{enumi}{2}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+\end_inset
+
+(Re)startovati dTwin; on skenira folder, poziva 
+\family typewriter
+getPluginInterface()
+\family default
+ i lista plugin po 
+\family typewriter
+getMenuName()
+\family default
+. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size small
+
+\lang bosnian
+Ako se ne pojavi, provjeriti 
+\family typewriter
+ba.natID/dTwin/Log
+\family default
+ za gresku učitavanja. 
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\lang bosnian
+Zavisnosti (
+\family typewriter
+mainUtils.dll
+\family default
+, 
+\family typewriter
+Matrix.dll
+\family default
+, natGUI) dolaze s aplikacijom, pa se razrješavaju pri učitavanju.
+\end_layout
+
+\end_body
+\end_document

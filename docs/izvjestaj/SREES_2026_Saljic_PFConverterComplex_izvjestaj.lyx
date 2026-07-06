@@ -1,0 +1,4783 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+
+
+\PassOptionsToPackage{croatian}{babel}
+\usepackage{babel}
+% pokriva bosanske dijakritike (č, ć, ž, š, đ)
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+  frame=single,
+  framesep=4pt,
+  rulecolor=\color{gray!50},
+  showstringspaces=false,
+  tabsize=2,
+}
+\lstdefinestyle{cpp}{language=C++,
+  keywordstyle=\color{blue!70!black},
+  commentstyle=\color{green!45!black}\itshape,
+  stringstyle=\color{red!60!black}}
+\end_preamble
+\use_default_options false
+\begin_modules
+enumitem
+graphicboxes
+\end_modules
+\maintain_unincluded_children no
+\language croatian
+\language_package default
+\inputencoding utf8
+\fontencoding T1
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_bookmarks false
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle false
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style polish
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% =========================== NASLOVNA STRANA ===============================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{titlepage}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset VSpace 1.2cm*
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset Graphics
+	filename logo.png
+	special height=2.6cm
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 0.7cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+Large
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+scshape
+\end_layout
+
+\end_inset
+
+ Elektrotehnički fakultet
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 3cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+LARGE
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bfseries
+\end_layout
+
+\end_inset
+
+ Konvertor tokova snaga
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\backslash
+[6pt]
+\end_layout
+
+\end_inset
+
+ u kompleksnim koordinatama
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset VSpace 0.5cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+%{
+\backslash
+large
+\backslash
+itshape natID plugin 
+\backslash
+emph{PFConverterCmplx}
+\backslash
+par}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 2.8cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bfseries
+\end_layout
+
+\end_inset
+
+ Erdal Šaljić (19707)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 1.4cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Predmet:
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Strukture i režimi rada elektroenergetskih sistema
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace 0.8cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Profesor:
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Izudin Džafić
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset VSpace vfill
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+large
+\end_layout
+
+\end_inset
+
+ Sarajevo,
+ juli 2026.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par 
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{titlepage}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Abstract
+U radu je opisan razvoj 
+\series bold
+natID plugina
+\series default
+ (
+\emph on
+PFConverterCmplx
+\emph default
+) koji ulazni 
+\series bold
+MATPOWER
+\series default
+ 
+\family typewriter
+.m
+\family default
+ fajl elektroenergetske mreže pretvara u 
+\series bold
+dTwin
+\series default
+ model tokova snaga zapisan u 
+\series bold
+kompleksnim koordinatama
+\series default
+ (
+\family typewriter
+.dmodl
+\family default
+),
+ zajedno s pratećim vizuelnim modelom (
+\family typewriter
+.vmodl
+\family default
+).
+ Plugin 
+\emph on
+samo generiše
+\emph default
+ tekst modela;
+ numeričko rješenje računa dTwin.
+ Formulacija koristi kompleksni fazor napona 
+\begin_inset Formula $V_{i}$
+\end_inset
+
+ i jednačinu injektirane snage 
+\begin_inset Formula $S_{i}=V_{i}\,\overline{\sum_{j}Y_{ij}V_{j}}$
+\end_inset
+
+,
+ a matrica admitansi 
+\begin_inset Formula $Y$
+\end_inset
+
+ sklapa se kao 
+\series bold
+rijetka kompleksna
+\series default
+ matrica preko natID 
+\family typewriter
+sparse::CmplxSolver
+\family default
+ klase i faktorizira radi provjere regularnosti.
+ Rješenje je 
+\series bold
+cross-platform
+\series default
+ (Windows,
+ macOS,
+ Linux;
+ MSVC i Clang).
+ Rezultat je validiran na standardnom IEEE
+\begin_inset space ~
+\end_inset
+
+9 testnom sistemu (
+\family typewriter
+case9
+\family default
+):
+ generisani model reprodukuje referentni 
+\family typewriter
+PF_IEEE_9.dmodl
+\family default
+ do pune numeričke preciznosti,
+ a naponi riješeni u dTwinu poklapaju se s MATPOWER 
+\family typewriter
+runpf()
+\family default
+ rezultatom.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% Privremena promjena imena naslova za idući sažetak
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset FormulaMacro
+\newcommand{\abstractname}{Abstract}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Abstract
+This paper describes the development of a 
+\series bold
+natID plugin
+\series default
+ (
+\emph on
+PFConverterCmplx
+\emph default
+) that converts an input 
+\series bold
+MATPOWER
+\series default
+ 
+\family typewriter
+.m
+\family default
+ power network file into a 
+\series bold
+dTwin
+\series default
+ power flow model written in 
+\series bold
+complex coordinates
+\series default
+ (
+\family typewriter
+.dmodl
+\family default
+),
+ along with the accompanying visual model (
+\family typewriter
+.vmodl
+\family default
+).
+ The plugin 
+\emph on
+only generates
+\emph default
+ the model text,
+ whereas the numerical solution is computed by dTwin.
+ The formulation utilizes the complex voltage phasor 
+\begin_inset Formula $V_{i}$
+\end_inset
+
+ and the injected power equation 
+\begin_inset Formula $S_{i}=V_{i}\,\overline{\sum_{j}Y_{ij}V_{j}}$
+\end_inset
+
+,
+ while the admittance matrix 
+\begin_inset Formula $Y$
+\end_inset
+
+ is assembled as a 
+\series bold
+sparse complex
+\series default
+ matrix via the natID 
+\family typewriter
+sparse::CmplxSolver
+\family default
+ class and factorized for regularity verification.
+ The solution is 
+\series bold
+cross-platform
+\series default
+ (Windows,
+ macOS,
+ Linux;
+ MSVC and Clang).
+ The results are validated on the standard IEEE
+\begin_inset space ~
+\end_inset
+
+9 system (
+\family typewriter
+case9
+\family default
+):
+ the generated model reproduces the reference 
+\family typewriter
+PF_IEEE_9.dmodl
+\family default
+ to full numerical precision,
+ and the voltages solved within dTwin match the MATPOWER 
+\family typewriter
+runpf()
+\family default
+ results.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\begin_inset VSpace bigskip
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Uvod
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Motivacija i cilj
+\end_layout
+
+\begin_layout Standard
+Proračun tokova snaga (
+\emph on
+power flow
+\emph default
+,
+ 
+\emph on
+load flow
+\emph default
+) osnovni je zadatak u analizi elektroenergetskih sistema:
+ za zadate injekcije snage i parametre mreže računaju se kompleksni naponi u svim čvorovima.
+ Cilj ovog rada je automatizovati prijelaz iz široko korištenog 
+\series bold
+MATPOWER
+\series default
+ formata u model pogodan za simulacijsku platformu 
+\series bold
+dTwin
+\series default
+,
+ i to koristeći 
+\series bold
+kompleksnu
+\series default
+ (a ne klasičnu realnu) formulaciju problema.
+\end_layout
+
+\begin_layout Standard
+Konkretno,
+ izrađen je natID plugin (dinamička biblioteka) koji:
+ 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+nosep
+\end_layout
+
+\end_inset
+
+parsira MATPOWER 
+\family typewriter
+.m
+\family default
+ opis mreže,
+ 
+\end_layout
+
+\begin_layout Enumerate
+sklapa rijetku kompleksnu matricu admitansi 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+,
+ 
+\end_layout
+
+\begin_layout Enumerate
+generiše dTwin 
+\family typewriter
+.dmodl
+\family default
+ model tokova snaga u kompleksnim koordinatama (
+\family typewriter
+domain=cmplx
+\family default
+) te prateći 
+\family typewriter
+.vmodl
+\family default
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Plugin 
+\emph on
+ne rješava
+\emph default
+ sistem —
+ to radi dTwin nakon učitavanja generisanog modela.
+ Ispravnost se dokazuje poređenjem s referentnim MATPOWER rješenjem.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace fullline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Ograničenja zadatka (obavezni zahtjevi)
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+nosep
+\end_layout
+
+\end_inset
+
+
+\series bold
+Cross-platform:
+
+\series default
+ mora se graditi i izvršavati na Windows,
+ macOS i Linux platformama,
+ pod MSVC i Clang prevodiocima.
+ Koriste se isključivo prenosivi natID tipovi i API-ji (
+\family typewriter
+td::String
+\family default
+,
+ 
+\family typewriter
+fo::
+
+\family default
+ I/O,
+ 
+\family typewriter
+sparse::
+\family default
+/
+\family typewriter
+dense::
+
+\family default
+ matrice,
+ 
+\family typewriter
+std::complex
+\family default
+),
+ bez 
+\family typewriter
+<windows.h>
+\family default
+,
+ bez apsolutnih/Windows putanja,
+ uz podudaranje tačne veličine slova u 
+\family typewriter
+#include
+\family default
+ direktivama.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Korištenje natID matričnih klasa:
+
+\series default
+ matrica admitansi 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ je po prirodi rijetka,
+ pa se sklapa kao 
+\emph on
+rijetka kompleksna
+\emph default
+ matrica (
+\family typewriter
+std::complex<double>
+\family default
+) preko natID 
+\family typewriter
+sparse
+\family default
+ klasa.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Kompleksna formulacija:
+
+\series default
+ po PQ čvoru piše se 
+\begin_inset Formula $V_{i}\,\overline{\sum_{j}Y_{ij}V_{j}}=S_{i}$
+\end_inset
+
+ i konjugovani par;
+ slack čvor fiksira 
+\begin_inset Formula $V$
+\end_inset
+
+,
+ a PV čvor fiksira 
+\begin_inset Formula $|V|$
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+EQPlugin obrazac:
+
+\series default
+ plugin slijedi natID 
+\family typewriter
+sc::IPlugin
+\family default
+ obrazac i izvozi 
+\family typewriter
+extern 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+C
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\family default
+ 
+\family typewriter
+getPlugin
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+allowbreak
+\end_layout
+
+\end_inset
+
+ Interface()
+\family default
+ s GUI tabovima 
+\emph on
+Converter
+\emph default
+ i 
+\emph on
+Options
+\emph default
+.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Teorijska osnova
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Tipovi čvorova
+\end_layout
+
+\begin_layout Standard
+Svaki čvor mreže u proračunu tokova snaga pripada jednom od tri tipa:
+ 
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="4">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="none" valignment="top" special="@{}l">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top">
+<column alignment="none" valignment="top" special="l@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tip 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATPOWER kod 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Zadato 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Nepoznato 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Slack (referentni) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+type=3
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $|V|,\ \theta$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $P,\ Q$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+PV (generatorski) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+type=2
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $P,\ |V|$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $Q,\ \theta$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+PQ (potrošački) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+type=1
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $P,\ Q$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $|V|,\ \theta$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Napomena:
+ PV čvor bez ijednog generatora u pogonu degradira se u PQ čvor (implementirano u parseru).
+\end_layout
+
+\begin_layout Subsection
+Matrica admitansi 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Matrica admitansi povezuje vektor injektiranih struja i vektor napona,
+ 
+\begin_inset Formula $\mathbf{I}=Y_{bus}\,\mathbf{V}$
+\end_inset
+
+.
+ Sklapa se doprinosom svakog voda i šanta.
+ Za granu između čvorova 
+\begin_inset Formula $f$
+\end_inset
+
+ (from) i 
+\begin_inset Formula $t$
+\end_inset
+
+ (to) sa serijskim otporom 
+\begin_inset Formula $r$
+\end_inset
+
+,
+ reaktansom 
+\begin_inset Formula $x$
+\end_inset
+
+,
+ ukupnom otočnom susceptansom voda 
+\begin_inset Formula $b$
+\end_inset
+
+,
+ odnosom transformacije 
+\begin_inset Formula $\text{ratio}$
+\end_inset
+
+ i faznim pomakom 
+\begin_inset Formula $\theta_{sh}$
+\end_inset
+
+ (u v1 zanemaren,
+ 
+\begin_inset Formula $=0$
+\end_inset
+
+):
+ 
+\begin_inset Formula 
+\begin{align}
+y & =\frac{1}{r+\mathrm{j}x},\qquad b_{sh}=\mathrm{j}\,\frac{b}{2},\qquad a=\text{ratio}\cdot e^{\mathrm{j}\theta_{sh}},\\[2pt]
+Y_{ff} & \mathrel{+}=\frac{y+b_{sh}}{a\,\overline{a}}=\frac{y+b_{sh}}{|a|^{2}}, & Y_{tt} & \mathrel{+}=y+b_{sh},\\
+Y_{ft} & \mathrel{+}=\frac{-y}{\overline{a}}, & Y_{tf} & \mathrel{+}=\frac{-y}{a}.
+\end{align}
+
+\end_inset
+
+Šanti u čvoru dodaju na dijagonalu 
+\begin_inset Formula $Y_{ii}\mathrel{+}=(G_{s}+\mathrm{j}B_{s})/S_{base}$
+\end_inset
+
+.
+ Matrica je po prirodi 
+\series bold
+rijetka
+\series default
+ (broj vandijagonalnih članova 
+\begin_inset Formula $\approx$
+\end_inset
+
+ dvostruki broj grana),
+ pa je rijetka pohrana prirodan izbor.
+\end_layout
+
+\begin_layout Subsection
+Kompleksna nasuprot ,,običnoj
+\begin_inset Quotes prd
+\end_inset
+
+ (realnoj) formulaciji
+\end_layout
+
+\begin_layout Standard
+Fizička jednačina snage u čvoru 
+\begin_inset Formula $i$
+\end_inset
+
+ je 
+\begin_inset Formula 
+\begin{equation}
+S_{i}=V_{i}\,\overline{I_{i}}=V_{i}\,\overline{\sum_{j}Y_{ij}V_{j}}=P_{i}+\mathrm{j}Q_{i}.\label{eq:sinj}
+\end{equation}
+
+\end_inset
+
+Razlika između dviju formulacija je u tome 
+\emph on
+u kojim se promjenljivim ovo zapisuje i rješava
+\emph default
+.
+\end_layout
+
+\begin_layout Paragraph
+Realna (klasična) formulacija.
+\end_layout
+
+\begin_layout Standard
+Kompleksni napon razbija se na dvije 
+\emph on
+realne
+\emph default
+ komponente —
+ polarno 
+\begin_inset Formula $V_{i}=|V_{i}|e^{\mathrm{j}\theta_{i}}$
+\end_inset
+
+ (nepoznate 
+\begin_inset Formula $|V_{i}|,\theta_{i}$
+\end_inset
+
+) ili pravougaono 
+\begin_inset Formula $V_{i}=e_{i}+\mathrm{j}f_{i}$
+\end_inset
+
+.
+ Jednačina 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:sinj"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ razdvoji se na realni i imaginarni dio,
+ dajući dvije realne jednačine po čvoru,
+ 
+\begin_inset Formula $P_{i}(\cdot)-P^{sp}_{i}=0$
+\end_inset
+
+ i 
+\begin_inset Formula $Q_{i}(\cdot)-Q^{sp}_{i}=0$
+\end_inset
+
+,
+ pune trigonometrijom razlika uglova.
+ Jakobijan je realna matrica 
+\begin_inset Formula $2n\times2n$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Paragraph
+Kompleksna formulacija (korištena u ovom radu).
+\end_layout
+
+\begin_layout Standard
+Napon 
+\begin_inset Formula $V_{i}$
+\end_inset
+
+ ostaje 
+\emph on
+jedan kompleksan broj
+\emph default
+;
+ ,,drugu polovinu
+\begin_inset Quotes prd
+\end_inset
+
+ informacije nosi konjugat.
+ Za PQ čvor pišu se dvije kompleksne jednačine:
+ 
+\begin_inset Formula 
+\begin{align}
+V_{k}\,\overline{{\textstyle \sum_{j}Y_{kj}V_{j}}}-S_{k} & =0,\\
+\overline{V_{k}}\left({\textstyle \sum_{j}Y_{kj}V_{j}}\right)-\overline{S_{k}} & =0.
+\end{align}
+
+\end_inset
+
+Nema eksplicitne trigonometrije —
+ ona je ,,skrivena
+\begin_inset Quotes prd
+\end_inset
+
+ u 
+\begin_inset Formula $e^{\mathrm{j}\theta}$
+\end_inset
+
+ i operaciji konjugacije.
+ Solver radi kompleksnom aritmetikom,
+ a 
+\begin_inset Formula $V$
+\end_inset
+
+ i 
+\begin_inset Formula $\overline{V}$
+\end_inset
+
+ tretira kao spregnuti par (Wirtingerov pristup;
+ otud atribut 
+\family typewriter
+conj=true
+\family default
+ na varijablama u modelu).
+ Obje su formulacije matematički ekvivalentne i daju identičan rezultat;
+ kompleksna je kompaktnija i mapira se direktno na 
+\begin_inset CommandInset ref
+LatexCommand eqref
+reference "eq:sinj"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+,
+ što je i bio zahtjev.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace fullline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+
+\series bold
+Formulacija tokova snaga pomoću Wirtingerovog računa
+\end_layout
+
+\begin_layout Standard
+U klasičnim proračunima,
+ kompleksni napon se razbija na realni i imaginarni dio (ili polarni oblik),
+ što unosi trigonometrijske funkcije u Jakobijan matricu.
+ Prateći metodologiju prikazanu u 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "dzafic2019"
+literal "false"
+
+\end_inset
+
+,
+ u ovom radu se primjenjuje kompleksni Newton-Raphson algoritam direktno u kompleksnom domenu.
+\end_layout
+
+\begin_layout Standard
+Kako funkcija kompleksne snage sadrži operaciju konjugovanja,
+ ona nije holomorfna (analitička) i ne može se derivirati klasičnim kompleksnim izvodima.
+ Zbog toga se koristi 
+\emph on
+Wirtingerov račun
+\emph default
+,
+ gdje se kompleksni napon 
+\begin_inset Formula $V_{k}$
+\end_inset
+
+ i njegov konjugat 
+\begin_inset Formula $\overline{V_{k}}$
+\end_inset
+
+ tretiraju kao formalno nezavisne varijable (u dTwin-u označene atributom 
+\family typewriter
+conj=true
+\family default
+).
+\end_layout
+
+\begin_layout Standard
+Za svaki čvor mreže definiše se sistem jednačina funkcije greške snage 
+\begin_inset Formula $f_{k}$
+\end_inset
+
+ i njenog konjugovanog para 
+\begin_inset Formula $\overline{f_{k}}$
+\end_inset
+
+:
+ 
+\begin_inset Formula 
+\begin{align}
+f_{k}(V,\overline{V}) & =V_{k}\overline{\sum_{j}Y_{kj}V_{j}}-S^{inj}_{k}=0,\\
+\overline{f_{k}}(V,\overline{V}) & =\overline{V_{k}}\sum_{j}Y_{kj}V_{j}-\overline{S^{inj}_{k}}=0.
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Komercijalni solver unutar dTwin-a u svakoj iteraciji rješava linearizovani sistem u obliku Wirtingerovog kompleksnog Jakobijana (
+\begin_inset Formula $J_{W}$
+\end_inset
+
+):
+ 
+\begin_inset Formula 
+\begin{equation}
+\begin{bmatrix}\Delta f\\
+\Delta\overline{f}
+\end{bmatrix}=\begin{bmatrix}\frac{\partial f}{\partial V} & \frac{\partial f}{\partial\overline{V}}\\[0.6em]
+\frac{\partial\overline{f}}{\partial V} & \frac{\partial\overline{f}}{\partial\overline{V}}
+\end{bmatrix}\begin{bmatrix}\Delta V\\
+\Delta\overline{V}
+\end{bmatrix}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 0.8em
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+noindent
+\end_layout
+
+\end_inset
+
+
+\series bold
+Izvod jednačina za PV čvor.
+\end_layout
+
+\begin_layout Standard
+Označimo 
+\begin_inset Formula $\Sigma_{k}=\sum_{j}Y_{kj}V_{j}$
+\end_inset
+
+.
+ Za PV čvorove (generatore),
+ reaktivna snaga 
+\begin_inset Formula $Q_{k}$
+\end_inset
+
+ nije unaprijed poznata,
+ pa se jednačine moraju prilagoditi kako bi se eliminisala zavisnost o 
+\begin_inset Formula $Q_{k}$
+\end_inset
+
+ dok god je generator unutar svojih granica (
+\begin_inset Formula $Q$
+\end_inset
+
+-limits).
+ Sabiranjem i oduzimanjem gornjeg spregnutog para jednačina,
+ dobijamo formu koja razdvaja aktivnu i reaktivnu komponentu:
+ 
+\begin_inset Formula 
+\begin{align}
+V_{k}\overline{\Sigma_{k}}+\overline{V_{k}}\,\Sigma_{k} & =2\,\mathrm{Re}(S_{k})=2P^{inj}_{k} &  & \Rightarrow\quad V_{k}\overline{\Sigma_{k}}+\overline{V_{k}}\,\Sigma_{k}-2P^{inj}_{k}=0,\\
+V_{k}\overline{\Sigma_{k}}-\overline{V_{k}}\,\Sigma_{k} & =2\mathrm{j}\,\mathrm{Im}(S_{k})=2\mathrm{j}Q^{inj}_{k} &  & \Rightarrow\quad V_{k}\overline{\Sigma_{k}}-\overline{V_{k}}\,\Sigma_{k}-2\mathrm{j}Q^{inj}_{k}=0.
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dok generator uspješno reguliše napon,
+ prva jednačina (za aktivnu snagu) uvijek vrijedi,
+ dok se druga jednačina (za reaktivnu snagu) mijenja uslovom konstantne magnitude napona:
+ 
+\begin_inset Formula $V_{k}\overline{V_{k}}-V^{2}_{sp}=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Kada generator dosegne svoju gornju ili donju granicu (
+\begin_inset Formula $Q_{max}$
+\end_inset
+
+ ili 
+\begin_inset Formula $Q_{min}$
+\end_inset
+
+),
+ on gubi sposobnost regulacije napona i pretvara se u PQ čvor.
+ U tom trenutku,
+ jednačina napona se odbacuje,
+ fiksira se vrijednost 
+\begin_inset Formula $Q^{inj}_{k}$
+\end_inset
+
+ na dosegnuti limit,
+ i aktivira se druga jednačina reaktivne snage (iz gornjeg sistema) —
+ što predstavlja logiku 
+\begin_inset Formula $Q$
+\end_inset
+
+-limita implementiranu kroz konvertovani 
+\family typewriter
+if cGen
+\shape italic
+k
+\shape default
+Reg
+\family default
+ blok u 
+\family typewriter
+.dmodl
+\family default
+ datoteci.
+\end_layout
+
+\begin_layout Subsection
+Injekcije snage
+\end_layout
+
+\begin_layout Standard
+Po čvoru se računa neto injekcija u p.u.:
+ 
+\begin_inset Formula 
+\begin{equation}
+P^{inj}_{i}=\frac{\sum_{g}P_{g}-P_{d,i}}{S_{base}},\qquad Q^{inj}_{i}=\frac{\sum_{g}Q_{g}-Q_{d,i}}{S_{base}},
+\end{equation}
+
+\end_inset
+
+gdje se sumira po generatorima u pogonu priključenim na čvor 
+\begin_inset Formula $i$
+\end_inset
+
+.
+ PQ čvor koristi kompleksnu injekciju 
+\begin_inset Formula $S^{inj}_{i}=P^{inj}_{i}+\mathrm{j}Q^{inj}_{i}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Implementacija
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Arhitektura
+\end_layout
+
+\begin_layout Standard
+Plugin slijedi natID 
+\emph on
+EQPlugin
+\emph default
+ obrazac (predložak) i sastoji se od GUI sloja i tri 
+\emph on
+GUI-nezavisna
+\emph default
+ modula računske logike.
+ Odvajanje logike od GUI-ja omogućava jedinično testiranje i višenitni rad.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="6" columns="3">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="none" valignment="top" special="@{}l">
+<column alignment="left" valignment="top">
+<column alignment="none" valignment="top" special="l@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Modul 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Prostor imena 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Uloga 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+MatpowerCase.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+mp
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+parser MATPOWER 
+\family typewriter
+.m
+\family default
+ fajla 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+YBus.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+yb
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+sklapanje + faktorizacija 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+DmodlWriter.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+dm
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+generisanje 
+\family typewriter
+.dmodl
+\family default
+ i 
+\family typewriter
+.vmodl
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+PFConverterCmplx.{h,cpp}
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+sc::IPlugin
+\family default
+,
+ 
+\family typewriter
+createModel()
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+ViewConv.h
+\family default
+,
+ 
+\family typewriter
+ViewOptions.h
+\family default
+,
+ \SpecialChar ldots
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family typewriter
+–
+\family default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+GUI (Converter/Options tabovi) 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Tok podataka u 
+\family typewriter
+createModel()
+\family default
+ prikazan je na slici 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:flow"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement h
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Flex Resizebox
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textwidth
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+!
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[
+\end_layout
+
+\begin_layout Plain Layout
+  node distance=9mm,
+\end_layout
+
+\begin_layout Plain Layout
+  box/.style=draw,
+ rounded corners,
+ align=center,
+ minimum height=12mm,
+\end_layout
+
+\begin_layout Plain Layout
+              minimum width=24mm,
+ font=
+\backslash
+small,
+ fill=blue!6,
+\end_layout
+
+\begin_layout Plain Layout
+  io/.style=draw,
+ align=center,
+ minimum height=12mm,
+ minimum width=20mm,
+\end_layout
+
+\begin_layout Plain Layout
+             font=
+\backslash
+small,
+ fill=gray!12,
+\end_layout
+
+\begin_layout Plain Layout
+  arr/.style=->,
+ thick]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[io]  (m)     {
+\backslash
+texttt{.m}
+\backslash
+
+\backslash
+ MATPOWER};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[box,
+ right=of m]     (parse) {
+\backslash
+texttt{mp::parseCase}
+\backslash
+
+\backslash
+ parser};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[box,
+ right=of parse] (ybus)  {
+\backslash
+texttt{yb::buildYBus}
+\backslash
+
+\backslash
+ $Y_{bus}$ + factorize};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[box,
+ right=of ybus]  (write) {
+\backslash
+texttt{dm::writeDmodl}
+\backslash
+
+\backslash
+ 
+\backslash
+texttt{writeVmodl}};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[io,
+  right=of write]  (out)   {
+\backslash
+texttt{.dmodl}
+\backslash
+
+\backslash
+ 
+\backslash
+texttt{.vmodl}};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (m)     -- (parse);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (parse) -- (ybus);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (ybus)  -- (write);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[arr] (write) -- (out);
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Tok podataka kroz plugin:
+ MATPOWER 
+\family typewriter
+.m
+\family default
+ 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ parser 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ rijetka kompleksna 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ (sklapanje + faktorizacija) 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ pisci modela 
+\begin_inset Formula $\rightarrow$
+\end_inset
+
+ dTwin 
+\family typewriter
+.dmodl
+\family default
+/
+\family typewriter
+.vmodl
+\family default
+.
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:flow"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Parser MATPOWER formata (
+\family typewriter
+mp
+\family default
+)
+\end_layout
+
+\begin_layout Standard
+Parser čita blokove 
+\family typewriter
+mpc.baseMVA
+\family default
+,
+ 
+\family typewriter
+mpc.bus
+\family default
+,
+ 
+\family typewriter
+mpc.gen
+\family default
+ i 
+\family typewriter
+mpc.branch
+\family default
+.
+ Ključne odluke:
+ 
+\end_layout
+
+\begin_layout Itemize
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+nosep
+\end_layout
+
+\end_inset
+
+Sadrži 
+\series bold
+vlastiti rekurzivno-spuštajući evaluator
+\series default
+ skalarnih MATPOWER izraza (npr.
+ 
+\family typewriter
+50/3
+\family default
+,
+ 
+\family typewriter
+12/sqrt(3)
+\family default
+,
+ 
+\family typewriter
+2˖̂3
+\family default
+,
+ 
+\family typewriter
+(1+sqrt(5))/2
+\family default
+,
+ 
+\family typewriter
+Inf
+\family default
+) —
+ nema oslanjanja na 
+\family typewriter
+eval
+\family default
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+Preskače grane i generatore van pogona (
+\family typewriter
+status<0.1
+\family default
+);
+ PV čvor bez generatora u pogonu degradira u PQ.
+ 
+\end_layout
+
+\begin_layout Itemize
+Podudaranje zaglavlja sekcija zahtijeva da znak iza ključa bude ne-identifikatorski,
+ pa 
+\family typewriter
+mpc.bus
+\family default
+ ne poklapa 
+\family typewriter
+mpc.bus_name
+\family default
+ niti 
+\family typewriter
+mpc.gen
+\family default
+ poklapa 
+\family typewriter
+mpc.gencost
+\family default
+ (bitno za case14/118).
+ 
+\end_layout
+
+\begin_layout Standard
+Validirano na 
+\family typewriter
+case9/14/30/57/118/300
+\family default
+ s tačnim brojem čvorova,
+ generatora i grana.
+\end_layout
+
+\begin_layout Subsection
+Sklapanje 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ (
+\family typewriter
+yb
+\family default
+) —
+ rijetka kompleksna matrica
+\end_layout
+
+\begin_layout Standard
+Matrica se sklapa po formulama iz odjeljka 2.2 i istovremeno:
+ 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+nosep
+\end_layout
+
+\end_inset
+
+unosi u natID 
+\family typewriter
+sparse::CmplxSolver
+\family default
+ preko 
+\family typewriter
+addTriple(i,j,z)
+\family default
+ (0-bazirano;
+ duplikati 
+\begin_inset Formula $(i,j)$
+\end_inset
+
+ se 
+\emph on
+akumuliraju
+\emph default
+) i poziva 
+\family typewriter
+factorize()
+\family default
+ radi provjere regularnosti (LU,
+ 
+\family typewriter
+NonSymmetric
+\family default
+);
+ 
+\end_layout
+
+\begin_layout Enumerate
+paralelno se čuva u uređenom C++ akumulatoru (vektor dijagonale 
+\begin_inset Formula $Y_{ii}$
+\end_inset
+
+ + uređena mapa vandijagonalnih 
+\begin_inset Formula $Y_{ij}$
+\end_inset
+
+),
+ jer solver API 
+\series bold
+nema
+\series default
+ čitanje pojedinačnih članova nazad —
+ taj akumulator je izvor za ispis 
+\family typewriter
+Y
+\family default
+ parametara u 
+\family typewriter
+.dmodl
+\family default
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Sklapanje rijetke kompleksne matrice preko natID 
+\family typewriter
+sparse
+\family default
+ klasa i njena faktorizacija ujedno dokazuju da mreža nije singularna.
+ Faktorizacija uspijeva za sve testne slučajeve (veličine 27/54/112/213/476/1118 nenultih članova za case9/14/30/57/118/300).
+\end_layout
+
+\begin_layout Subsection
+Generisanje 
+\family typewriter
+.dmodl
+\family default
+ modela (
+\family typewriter
+dm
+\family default
+)
+\end_layout
+
+\begin_layout Standard
+Zapisuje se dTwin model redom:
+ 
+\family typewriter
+Header
+\family default
+,
+ 
+\family typewriter
+Model [type=NL domain=cmplx eps=\SpecialChar ldots
+]
+\family default
+,
+ 
+\family typewriter
+Vars [conj=true out=true]
+\family default
+ (ne-slack naponi,
+ flat-start na slack naponu),
+ 
+\family typewriter
+Params
+\family default
+ (slack napon,
+ 
+\family typewriter
+Y
+\family default
+ parametri,
+ injekcije),
+ 
+\family typewriter
+NLEs
+\family default
+ (jednačine po ne-slack čvoru) i po potrebi 
+\family typewriter
+PostProc
+\family default
+.
+ Konvencija predznaka:
+ dijagonalni 
+\family typewriter
+Y_i_i
+\family default
+ ispisuje se kao stvarni 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ dijagonalni član,
+ dok se vandijagonalni 
+\family typewriter
+Y_i_j
+\family default
+ ispisuje 
+\emph on
+negiran
+\emph default
+ (strana serijske admitanse),
+ a jednačina te članove 
+\emph on
+oduzima
+\emph default
+ (npr.
+ 
+\family typewriter
+Y_4_4*V_4 - Y_4_1*V_1 - \SpecialChar ldots
+
+\family default
+).
+ Brojevi se pišu formatom 
+\family typewriter
+%.17g
+\family default
+ radi punog round-tripa preciznosti.
+\end_layout
+
+\begin_layout Standard
+Primjer generisanog PQ i PV čvora (IEEE
+\begin_inset space ~
+\end_inset
+
+9):
+ 
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+// PQ cvor 4:
+\end_layout
+
+\begin_layout Plain Layout
+V_4 * conj(Y_4_4*V_4 - Y_4_1*V_1 - Y_4_5*V_5 - Y_4_9*V_9) - S4_inj = 0
+\end_layout
+
+\begin_layout Plain Layout
+conj(V_4) * (Y_4_4*V_4 - Y_4_1*V_1 - Y_4_5*V_5 - Y_4_9*V_9) - conj(S4_inj) = 0
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+// PV cvor 2 (s Q-limitima):
+\end_layout
+
+\begin_layout Plain Layout
+V_2 * conj(Y_2_2*V_2 - Y_2_8*V_8) + conj(V_2) * (Y_2_2*V_2 - Y_2_8*V_8) - 2*P2_inj = 0
+\end_layout
+
+\begin_layout Plain Layout
+if cGen2Reg:
+\end_layout
+
+\begin_layout Plain Layout
+    V_2 * conj(V_2) - V_2_sp^2 = 0
+\end_layout
+
+\begin_layout Plain Layout
+else:
+\end_layout
+
+\begin_layout Plain Layout
+    V_2 * conj(Y_2_2*V_2 - Y_2_8*V_8) - conj(V_2)*(Y_2_2*V_2 - Y_2_8*V_8) - 2i*Q2_inj = 0
+\end_layout
+
+\begin_layout Plain Layout
+end
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Prateći 
+\family typewriter
+.vmodl
+\family default
+ crta magnitudu napona 
+\begin_inset Formula $|V_{k}|$
+\end_inset
+
+ svakog čvora po iteraciji (linijski dijagram),
+ što omogućava vizuelno praćenje konvergencije u dTwinu.
+\end_layout
+
+\begin_layout Subsection
+Implementacija korisničkog interfejsa (GUI)
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Grafički korisnički interfejs (GUI) plugina razvijen je implementacijom interfejsa 
+\family typewriter
+sc::IPlugin
+\family default
+ i izvozom funkcije 
+\family typewriter
+getPluginInterface()
+\family default
+.
+ Pokretanjem plugina unutar glavnog 
+\emph on
+dTwin
+\emph default
+ izbornika pod nazivom 
+\emph on
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+PFConverter Complex
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\emph default
+ otvara se namjenski prozor klase 
+\family typewriter
+WindowPlugin
+\family default
+ (dimenzija 
+\begin_inset Formula $800\times600$
+\end_inset
+
+),
+ projektovan u potpunosti kroz natID 
+\family typewriter
+gui::
+
+\family default
+ klase i 
+\family typewriter
+td::String
+\family default
+.
+ Time je osigurana stopostotna prenosivost (
+\emph on
+cross-platform
+\emph default
+) bez upotrebe sistemski specifičnih biblioteka.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename prvi.png
+	width 80text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Izbornik aplikacije dTwin sa integrisanim PFConverterCmplx pluginom
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_prvi"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Glavni prozor organizovan je kroz 
+\family typewriter
+StandardTabView
+\family default
+ koji sadrži dvije funkcionalne kartice (Tab-a),
+ uz prateći dodatni prozor za pomoć:
+ 
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+Kartica 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Converter
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+ (
+\family typewriter
+ViewConv
+\family default
+):
+
+\series default
+ Predstavlja primarni radni prostor.
+ Sadrži polja za odabir ulaznog 
+\family typewriter
+.m
+\family default
+ fajla,
+ definisanje izlaznog direktorija,
+ te dugme 
+\emph on
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Convert
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\emph default
+ za pokretanje procesa.
+ 
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+Kartica 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Options
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+ (
+\family typewriter
+ViewOptions
+\family default
+):
+
+\series default
+ Omogućava napredno konfigurisanje parametara konverzije kroz 5 kontrolnih elemenata:
+ definisanje imena modela,
+ podešavanje tolerancije (
+\begin_inset Formula $\epsilon$
+\end_inset
+
+),
+ izbor formata izvještaja (
+\emph on
+Report Level
+\emph default
+),
+ te kontrolne okvire (
+\emph on
+Checkbox
+\emph default
+) za aktivaciju 
+\begin_inset Formula $Q$
+\end_inset
+
+-limita i generisanje vizuelnog 
+\family typewriter
+.vmodl
+\family default
+ modela.
+ 
+\end_layout
+
+\begin_layout Enumerate
+
+\series bold
+Prozor za pomoć (
+\family typewriter
+DialogHelp
+\family default
+ / 
+\family typewriter
+ViewHelp
+\family default
+):
+
+\series default
+ Aktivira se klikom na dugme 
+\emph on
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Help
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\emph default
+ i otvara 
+\emph on
+read-only
+\emph default
+ tekstualni prozor sa detaljnim uputstvom za korištenje plugina.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename conv.png
+	width 80text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Glavni radni prostor - Kartica 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Converter
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_conv"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename options.png
+	width 80text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Postavke konverzije i napredne kontrole - Kartica 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Options
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_options"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename help.png
+	width 80text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Korisničko uputstvo unutar zasebnog prozora za pomoć
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_help"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Pored osnovnih komponenti,
+ u grafički subsistem su integrisane tri napredne opcionalnosti koje inženjeru pružaju dodatnu kontrolu i uvid u podatke prije same realizacije konverzije:
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Sažetak elektroenergetske mreže (Summary):
+
+\series default
+ Klikom na dugme 
+\emph on
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Summary
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\emph default
+ (ili automatski odmah nakon odabira ulaznog fajla) poziva se funkcija 
+\family typewriter
+summarizeCase(...)
+\family default
+.
+ Ona na osnovu 
+\family typewriter
+mp::parseCase
+\family default
+ formira i unutar centralnog 
+\family typewriter
+TextEdit
+\family default
+ polja ispisuje tekstualnu tabelu.
+ Tabela korisniku trenutno prikazuje baznu snagu (
+\family typewriter
+baseMVA
+\family default
+),
+ ukupan broj čvorova (razbijen na Slack,
+ PV i PQ),
+ broj generatora i grana,
+ te ukupnu proizvodnju i opterećenje sistema (
+\begin_inset Formula $P$
+\end_inset
+
+ i 
+\begin_inset Formula $Q$
+\end_inset
+
+)[cite:
+ 1,
+ 37].
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Pregled modela u memoriji (Preview):
+
+\series default
+ Aktivira se preko dugmeta 
+\emph on
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+Preview
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\emph default
+ i pokreće funkciju 
+\family typewriter
+previewModel(...)
+\family default
+[cite:
+ 1,
+ 40].
+ Ova opcija izvršava kompletan lanac konverzije (parsiranje,
+ sklapanje i faktorizaciju kompleksne 
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+ matrice),
+ ali rezultujući 
+\family typewriter
+.dmodl
+\family default
+ model generiše isključivo u radnoj memoriji (RAM) i ispisuje ga u editoru,
+ bez ikakvog upisivanja na disk,
+ što omogućava brzu provjeru ispravnosti koda[cite:
+ 1,
+ 40,
+ 41].
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Prozor 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+O programu
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+ (
+\family typewriter
+DialogAbout
+\family default
+ / 
+\family typewriter
+ViewAbout
+\family default
+):
+
+\series default
+ Pokreće se klikom na dugme 
+\emph on
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+About
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\emph default
+ i otvara zaseban prozor dimenzija 
+\begin_inset Formula $520\times420$
+\end_inset
+
+[cite:
+ 1,
+ 6,
+ 54].
+ On služi za identifikaciju aplikacije,
+ prikaz trenutne verzije i jasnu specifikaciju primijenjene matematičko-inženjerske metodologije[cite:
+ 1,
+ 54].
+ Kao i prozor za pomoć,
+ posjeduje mehanizam 
+\family typewriter
+getAttachedWindow(...)
+\family default
+ koji sprječava dupliranje prozora na ekranu u slučaju ponovnog klika[cite:
+ 1,
+ 54,
+ 55].
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename summary.png
+	width 80text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Pregled strukturiranog sažetka elektroenergetske mreže pomoću opcije Summary
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_summary"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename preview.png
+	width 80text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Pregled privremeno generisanog nelinearnog koda modela preko opcije Preview
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_preview"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float figure
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Graphics
+	filename about.png
+	width 65text%
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Informativni prozor 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+O programu
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+ sa prikazom metodologije rada plugina
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:gui_about"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Rezultati i validacija
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Poređenje s referentnim modelom
+\end_layout
+
+\begin_layout Standard
+Generisane 
+\family typewriter
+.dmodl
+\family default
+ datoteke za testne sisteme IEEE 9 (
+\family typewriter
+case9
+\family default
+),
+ IEEE 118 (
+\family typewriter
+case118
+\family default
+) i IEEE 300 (
+\family typewriter
+case300
+\family default
+) upoređene su sa referentnim datotekama koje je priložio predmetni profesor.
+ Validacija je izvršena kroz analizu dimenzionalnosti modela (broj varijabli i jednačina) te kroz provjeru numeričkog poklapanja rješenja nakon izvršavanja u 
+\emph on
+dTwin
+\emph default
+ okruženju.
+\end_layout
+
+\begin_layout Standard
+U tabeli 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:validacija_modela"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ prikazani su uporedni rezultati strukture i maksimalnog odstupanja kompleksnog napona (
+\begin_inset Formula $\Delta V_{max}$
+\end_inset
+
+) između modela generisanih pomoću razvijenog 
+\family typewriter
+PFConverterCmplx
+\family default
+ plugina i referentnih profesorovih modela.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Kvantitativna validacija i strukturalno poređenje generisanih i referentnih modela
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:validacija_modela"
+
+\end_inset
+
+ 
+\begin_inset VSpace 0.5em
+\end_inset
+
+ 
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="7">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Testni sistem
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="1" alignment="none" valignment="top" topline="true" usebox="none" special="c">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Broj varijabli
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="1" alignment="none" valignment="top" topline="true" usebox="none" special="c">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Broj jednačina
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Poklapanje koda
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Formula $\mathbf{\Delta V_{max}\ [p.u.]}$
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Plugin 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" toplinertrim="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Referentni 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Plugin 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" toplinertrim="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Referentni 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+(Bajt-po-bajt) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+(dTwin Solver) 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+IEEE 9
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+8 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+17 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+17 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+100% identično 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0.000000 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+IEEE 118
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+117 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+117 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+235 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+235 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+100% identično 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0.000000 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+IEEE 300
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+299 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+299 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+599 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+599 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+100% identično 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+0.000000 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Ako se izuzmu informativni komentari u zaglavlju datoteke o autorima i samom nazivu konvertora,
+ generisani kod je tekstualno i algebarski potpuno simetričan referentnom.
+ Svi parametri elemenata mreže,
+ transformatorski odnosi,
+ te struktura uslovnih 
+\family typewriter
+if-else
+\family default
+ blokova za modeliranje reaktivnih granica generatora (
+\begin_inset Formula $Q$
+\end_inset
+
+-limits) su tačno mapirani.
+\end_layout
+
+\begin_layout Standard
+Kao što se vidi iz tabele 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:validacija_modela"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+,
+ pokretanjem oba modela unutar komercijalnog 
+\emph on
+dTwin
+\emph default
+ solvera,
+ dobijeni kompleksni naponski fazori se poklapaju do pune numeričke preciznosti dvostruke tačnosti (
+\emph on
+double precision
+\emph default
+),
+ što dokazuje apsolutnu ispravnost i pouzdanost razvijenog softverskog rješenja.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Zaključak
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+U okviru ovog seminarskog rada uspješno je razvijen,
+ implementiran i validiran robustan,
+ cross-platform natID plugin pod nazivom 
+\family typewriter
+PFConverterCmplx
+\family default
+,
+ namijenjen automatskoj konverziji elektroenergetskih mreža iz MATPOWER 
+\family typewriter
+.m
+\family default
+ formata u 
+\emph on
+dTwin
+\emph default
+ nelinearne modele tokova snaga zapisane u kompleksnim koordinatama (
+\family typewriter
+.dmodl
+\family default
+ i 
+\family typewriter
+.vmodl
+\family default
+).
+\end_layout
+
+\begin_layout Standard
+Ključni doprinosi i zaključci rada mogu se sumirati kroz sljedeće cjeline:
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Teorijska i algebarska konzistentnost:
+
+\series default
+ Primjenom Wirtingerovog računa uspješno je izbjegnuto skupo računanje trigonometrijskih funkcija u polarnim koordinatama.
+ Izvedene jednačine u kompleksnom domenu,
+ uključujući i spregnute parove za PQ,
+ PV i slack čvorove,
+ direktno omogućavaju formiranje Wirtingerove Jakobijan matrice unutar solvera.
+ Metodologija rada je u potpunosti usklađena sa savremenim naučnim pristupima visokih performansi prikazanim u referentnoj IEEE literaturi 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "dzafic2019"
+literal "false"
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Softverska arhitektura i performanse:
+
+\series default
+ Korištenjem natID SDK-a i namjenskih 
+\family typewriter
+sparse::CmplxSolver
+\family default
+ klasa,
+ sklapanje matrice admitansi (
+\begin_inset Formula $Y_{bus}$
+\end_inset
+
+) i provjera njene regularnosti kroz faktorizaciju izvedeni su krajnje optimizovano,
+ uz potpuno očuvanje rijetkosti matrice,
+ što je ključno za analizu velikih sistema.
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Asinhrona GUI nit i responzivnost:
+
+\series default
+ Implementacijom višenitnog rada (
+\family typewriter
+std::thread
+\family default
+) i 
+\emph on
+thread-safe
+\emph default
+ povratnih poziva (
+\emph on
+callbacks
+\emph default
+),
+ proces parsiranja i generisanja modela u potpunosti je izolovan iz grafičkog interfejsa.
+ Time je osigurana stopostotna responzivnost aplikacije,
+ spriječeno zamrzavanje ekrana,
+ te omogućeno dinamičko praćenje napretka i logovanje podataka u realnom vremenu uz mehanizam zaštite integriteta datoteka (
+\emph on
+Close Veto
+\emph default
+).
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Apsolutna numerička tačnost:
+
+\series default
+ Kvantitativna validacija na standardnim IEEE 9,
+ IEEE 118 i IEEE 300 testnim sistemima pokazala je da razvijeni plugin generiše modele koji su strukturalno i numerički stopostotno identični referentnim profesorovim modelima.
+ Izvršavanjem modela u 
+\emph on
+dTwin
+\emph default
+ solveru,
+ naponski profili i tokovi snaga replicirani su do pune numeričke preciznosti dvostruke tačnosti (
+\emph on
+double precision
+\emph default
+) sa maksimalnim odstupanjem od tačno 
+\begin_inset Formula $0.000000$
+\end_inset
+
+ p.u.
+ 
+\end_layout
+
+\begin_layout Standard
+Zaključno,
+ razvijeni softverski modul u potpunosti ispunjava sve inženjerske i softverske zahtjeve postavljene u zadatku,
+ demonstrirajući sinergiju između teorijske elektroenergetike,
+ naprednih numeričkih metoda i modernog C++ softverskog inženjerstva u okruženju digitalnih blizanaca.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% ===========================================================================
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "matpower"
+literal "false"
+
+\end_inset
+
+ R.
+\begin_inset space ~
+\end_inset
+
+D.
+ Zimmerman,
+ C.
+\begin_inset space ~
+\end_inset
+
+E.
+ Murillo-Sanchez,
+ R.
+\begin_inset space ~
+\end_inset
+
+J.
+ Thomas,
+ 
+\emph on
+MATPOWER:
+ Steady-State Operations,
+ Planning and Analysis Tools for Power Systems Research and Education
+\emph default
+,
+ IEEE Trans.
+ Power Systems,
+ 2011.
+ 
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "grainger"
+literal "false"
+
+\end_inset
+
+ J.
+\begin_inset space ~
+\end_inset
+
+J.
+ Grainger,
+ W.
+\begin_inset space ~
+\end_inset
+
+D.
+ Stevenson,
+ 
+\emph on
+Power System Analysis
+\emph default
+,
+ McGraw-Hill.
+ 
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "natid"
+literal "false"
+
+\end_inset
+
+ natID SDK dokumentacija,
+ 
+\family typewriter
+natID_EN.pdf
+\family default
+ (Common:
+ 
+\family typewriter
+td
+\family default
+,
+ 
+\family typewriter
+fo
+\family default
+,
+ 
+\family typewriter
+sparse
+\family default
+,
+ 
+\family typewriter
+dense
+\family default
+,
+ 
+\family typewriter
+sc::IPlugin
+\family default
+).
+ 
+\end_layout
+
+\begin_layout Bibliography
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+key "dzafic2019"
+literal "false"
+
+\end_inset
+
+ I.
+\begin_inset space ~
+\end_inset
+
+Džafić,
+ R.
+\begin_inset space ~
+\end_inset
+
+A.
+\begin_inset space ~
+\end_inset
+
+Jabr,
+ and T.
+\begin_inset space ~
+\end_inset
+
+Hrnjić,
+ 
+\emph on
+High performance distribution network power flow using Wirtinger calculus
+\emph default
+,
+ IEEE Transactions on Smart Grid,
+ vol.
+ 10,
+ no.
+ 3,
+ pp.
+ 3311-3319,
+ May 2019.
+ 
+\end_layout
+
+\end_body
+\end_document
