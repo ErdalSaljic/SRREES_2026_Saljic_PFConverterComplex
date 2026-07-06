@@ -1,0 +1,11 @@
+﻿Out/
+.vs/
+build/
+CMakeCache.txt
+CMakeFiles/
+*.dll
+*.exe
+*.obj
+*.pdb
+*.user
+.DS_Store
